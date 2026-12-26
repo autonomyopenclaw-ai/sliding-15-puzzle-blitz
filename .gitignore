@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.DS_Store
+gen_tables.py
+pack_tables.py
+pack_final.py
+tables.txt
